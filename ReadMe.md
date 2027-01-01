@@ -214,7 +214,7 @@
 <!-- ══════════════════════════ FOOTER ═══════════════════════════ -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <div align="center">
-  <p><em>« Building resilient architectures, designed to scale. »</em></p>
+  <p><em>« Building resilient architectures, designed to scal »</em></p>
   <br>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:145a32,50:0a3d1f,100:0d1117&height=100&section=footer" width="100%"/>
 </div>
